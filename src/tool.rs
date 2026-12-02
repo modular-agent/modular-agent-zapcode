@@ -64,6 +64,7 @@ static CALL_TOOL_FN: &str = "callTool";
 #[modular_agent(
     title = "ZC Tool",
     category = CATEGORY,
+    always_shared,
     string_config(name = CONFIG_NAME),
     text_config(name = CONFIG_DESCRIPTION),
     object_config(name = CONFIG_PARAMETERS),
